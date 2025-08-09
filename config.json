@@ -1,0 +1,22 @@
+{
+  "clients": {
+    "client1": {
+      "name": "Daksh",
+      "port_offset": 0,
+      "window_position": {"x": 50, "y": 50}
+    },
+    "client2": {
+      "name": "Arjun", 
+      "port_offset": 0,
+      "window_position": {"x": 770, "y": 50}
+    }
+  },
+  "server": {
+    "host": "localhost",
+    "port": 5000
+  },
+  "ui": {
+    "window_width": 700,
+    "window_height": 600
+  }
+}
